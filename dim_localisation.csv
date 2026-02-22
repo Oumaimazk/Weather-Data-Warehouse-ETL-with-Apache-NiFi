@@ -1,0 +1,31 @@
+pays,region,departement,ville,code_postal,type_zone
+France,Ile-de-France,Paris,Paris,75014,urbain
+France,Auvergne-Rhône-Alpes,Rhône,Lyon,69500,urbain
+France,Provence-Alpes-Côte d'Azur,Bouches-du-Rhône,Marseille,13700,urbain
+France,Occitanie,Haute-Garonne,Toulouse,31000,urbain
+France,Hauts-de-France,Nord,Lille,59000,urbain
+France,Grand Est,Bas-Rhin,Strasbourg,67000,urbain
+France,Bretagne,Finistère,Brest,29200,littoral
+France,Provence-Alpes-Côte d'Azur,Alpes-Maritimes,Nice,06000,littoral
+France,Nouvelle-Aquitaine,Gironde,Bordeaux,33000,urbain
+France,Bretagne,Ille-et-Vilaine,Rennes,35000,urbain
+France,Pays de la Loire,Loire-Atlantique,Nantes,44000,urbain
+France,Occitanie,Hérault,Montpellier,34000,urbain
+France,Auvergne-Rhône-Alpes,Isère,Grenoble,38000,montagne
+France,Corse,Corse-du-Sud,Ajaccio,20000,littoral
+France,Grand Est,Meurthe-et-Moselle,Nancy,54000,urbain
+France,Occitanie,Pyrénées-Orientales,Perpignan,66000,urbain
+France,Auvergne-Rhône-Alpes,Puy-de-Dôme,Clermont-Ferrand,63000,urbain
+France,Occitanie,Gard,Valleraugue,30570,montagne
+France,Hauts-de-France,Nord,Dunkerque,59140,littoral
+France,Bourgogne-Franche-Comté,Doubs,Besançon,25000,rural
+France,Bourgogne-Franche-Comté,Côte-d'Or,Dijon,21000,urbain
+France,Nouvelle-Aquitaine,Haute-Vienne,Limoges,87000,rural
+France,Centre-Val de Loire,Loiret,Orléans,45000,urbain
+France,Grand Est,Marne,Reims,51100,urbain
+France,Auvergne-Rhône-Alpes,Hautes-Alpes,La Grave,05320,haute-montagne
+France,Corse,Haute-Corse,Ersa,20253,littoral
+France,Bretagne,Finistère,Plogoff,29770,littoral
+France,Occitanie,Hautes-Pyrénées,Bagnères-de-Bigorre,65200,haute-montagne
+France,Normandie,Seine-Maritime,Rouen,76000,urbain
+France,Grand Est,Moselle,Metz,57000,urbain

@@ -1,0 +1,31 @@
+code_station,nom_station,latitude,longitude,altitude,type_station,date_mise_en_service,est_active
+FR001,Paris-Montsouris,48.822047,2.336984,75,urbaine,1872-01-01,true
+FR002,Lyon-Bron,45.727371,4.944226,198,aéroportuaire,1921-06-15,true
+FR003,Marseille-Marignane,43.437688,5.221231,5,aéroportuaire,1924-08-23,true
+FR004,Toulouse-Blagnac,43.625810,1.376206,152,aéroportuaire,1939-05-01,true
+FR005,Lille-Lesquin,50.563752,3.089752,47,aéroportuaire,1944-10-12,true
+FR006,Strasbourg-Entzheim,48.549664,7.640018,153,aéroportuaire,1947-03-08,true
+FR007,Brest-Guipavas,48.444479,-4.412131,103,aéroportuaire,1945-11-20,true
+FR008,Nice-Côte d'Azur,43.658531,7.215922,4,littorale,1943-09-05,true
+FR009,Bordeaux-Mérignac,44.830033,-0.691213,47,aéroportuaire,1940-07-10,true
+FR010,Rennes-Saint-Jacques,48.068764,-1.734966,36,périurbaine,1945-02-18,true
+FR011,Nantes-Atlantique,47.157558,-1.611254,26,aéroportuaire,1946-06-30,true
+FR012,Montpellier-Fréjorgues,43.576862,3.963040,2,aéroportuaire,1949-04-22,true
+FR013,Grenoble-Saint-Geoirs,45.362944,5.332752,384,montagne,1968-10-15,true
+FR014,Ajaccio-Campo dell'Oro,41.923637,8.792903,5,littorale,1956-08-03,true
+FR015,Nancy-Essey,48.691020,6.222090,212,périurbaine,1951-05-20,true
+FR016,Perpignan-Rivesaltes,42.737453,2.869901,43,méditerranéenne,1948-03-12,true
+FR017,Clermont-Ferrand-Aulnat,45.786667,3.159167,330,continentale,1950-11-07,true
+FR018,Mont Aigoual,44.121192,3.575791,1567,montagne,1894-10-17,true
+FR019,Dunkerque,51.031353,2.370591,11,littorale,1961-04-25,true
+FR020,Besançon-Thise,47.244673,6.083734,309,continentale,1963-12-08,true
+FR021,Dijon-Longvic,47.267943,5.087375,219,continentale,1947-09-14,true
+FR022,Limoges-Bellegarde,45.860833,1.175000,402,continentale,1951-01-30,true
+FR023,Orléans-Bricy,47.987778,1.759167,125,rurale,1945-12-05,true
+FR024,Reims-Prunay,49.210278,4.155556,95,rurale,1953-06-18,true
+FR025,Col du Lautaret,45.034167,6.409444,2058,haute-montagne,1984-07-12,true
+FR026,Cap Corse,43.000556,9.359444,110,littorale,1976-03-20,true
+FR027,Pointe du Raz,48.040694,-4.741972,73,littorale,1958-04-02,true
+FR028,Pic du Midi,42.936389,0.141944,2880,haute-montagne,1878-06-30,true
+FR029,Rouen-Boos,49.383056,1.181111,151,périurbaine,1955-10-22,true
+FR030,Metz-Frescaty,49.071667,6.126389,192,périurbaine,1948-08-17,false

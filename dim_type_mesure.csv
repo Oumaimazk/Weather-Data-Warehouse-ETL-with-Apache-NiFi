@@ -1,0 +1,10 @@
+code_mesure,nom_mesure,unite,description,precision_mesure
+TEMP_MIN,Température minimale,°C,Température minimale relevée sur la période,0.1
+TEMP_MAX,Température maximale,°C,Température maximale relevée sur la période,0.1
+TEMP_MOY,Température moyenne,°C,Température moyenne calculée sur la période,0.1
+PRECIP,Précipitations,mm,Quantité de précipitations tombées,0.5
+HUMIDITE,Humidité relative,%,Taux d'humidité dans l'air,1.0
+PRESSION,Pression atmosphérique,hPa,Pression atmosphérique au niveau de la mer,0.1
+VENT_VIT,Vitesse du vent,km/h,Vitesse moyenne du vent,0.5
+VENT_DIR,Direction du vent,°,Direction du vent (0-360°),5.0
+VENT_RAFALE,Vitesse rafale,km/h,Vitesse maximale du vent en rafale,
